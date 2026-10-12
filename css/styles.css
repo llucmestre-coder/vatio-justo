@@ -638,3 +638,7 @@ ul, ol { margin: 0; padding: 0; }
   .cap-in { gap: 4px; }
   .marca { font-size: 1.05rem; }
 }
+
+/* Peu amb el crèdit «Demo de Ductik» (12/10/2026): marge a sota perquè, en arribar
+   al final, el botó flotant de WhatsApp no tapi l'última línia del peu. */
+body:has(.wa-flotant) .peu { padding-bottom: 5.5rem; }
